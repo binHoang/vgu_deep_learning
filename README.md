@@ -1,6 +1,9 @@
-"# VGU Deep Learning course project"
+VGU Deep Learning course project
+
 Topic: Detecting Household Objects in Cluttered Scenes
+
 Start date: Dec 18, 2026
+
 Instructor: Dr. Nguyen Tuan Cuong
 
 Team's memebrs:
