@@ -1,0 +1,97 @@
+{
+  "source": "COCO train2017",
+  "annotations_url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip",
+  "seed": 42,
+  "classes": [
+    {
+      "id": 0,
+      "name": "cup",
+      "coco_id": 47
+    },
+    {
+      "id": 1,
+      "name": "bottle",
+      "coco_id": 44
+    },
+    {
+      "id": 2,
+      "name": "bowl",
+      "coco_id": 51
+    }
+  ],
+  "source_images": 118287,
+  "cleaning": {
+    "crowd_target_annotations": 383,
+    "excluded_source_images": 376
+  },
+  "eligible_pools": {
+    "pair": 4736,
+    "other_positive": 12920,
+    "negative": 100255
+  },
+  "quotas_by_split": {
+    "pair": [
+      700,
+      150,
+      150
+    ],
+    "other_positive": [
+      1820,
+      390,
+      390
+    ],
+    "negative": [
+      280,
+      60,
+      60
+    ]
+  },
+  "close_pair_cutoff": 0.16584537370861496,
+  "licenses": [
+    {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by-sa/2.0/",
+      "id": 5,
+      "name": "Attribution-ShareAlike License"
+    },
+    {
+      "url": "http://creativecommons.org/licenses/by-nd/2.0/",
+      "id": 6,
+      "name": "Attribution-NoDerivs License"
+    },
+    {
+      "url": "http://flickr.com/commons/usage/",
+      "id": 7,
+      "name": "No known copyright restrictions"
+    },
+    {
+      "url": "http://www.usa.gov/copyright.shtml",
+      "id": 8,
+      "name": "United States Government Work"
+    }
+  ],
+  "manifest_sha256": {
+    "train": "2c3b82e551034ad3825b20910b301d0781346ce818e7676119e430a0cef4056d",
+    "val": "d228270014a1a93b3afa7511db20f131f7067491990c2236cb3daf0a1d3b6637",
+    "test": "88d714feb0925d2c071d649e2898d4ad511113c2f2ccd214ef09243dc789f612"
+  }
+}
